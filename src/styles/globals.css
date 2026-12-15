@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #111318;
+  --bg-chassis: #1A1D24;
+  --bg-card: #232730;
+  --bg-card-elevated: #2A2F3A;
+  --border-subtle: #2F3542;
+  --stat-hp: #52F1AA;
+  --stat-atk: #EE975D;
+  --stat-def: #79D9E9;
+  --stat-spa: #E6ACF9;
+  --stat-spd: #F9DB51;
+  --stat-spe: #7CE8C8;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: #f3f4f6;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Custom slim scrollbar matching Figma right table track */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #171A21;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #3A4150;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #525B70;
+}

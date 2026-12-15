@@ -1,0 +1,3869 @@
+[
+  {
+    "dexNumber": 1,
+    "slug": "bulbasaur",
+    "nameEs": "Bulbasaur",
+    "nameEn": "Bulbasaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spa": 65,
+      "spd": 65,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 2,
+    "slug": "ivysaur",
+    "nameEs": "Ivysaur",
+    "nameEn": "Ivysaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 62,
+      "def": 63,
+      "spa": 80,
+      "spd": 80,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 3,
+    "slug": "venusaur",
+    "nameEs": "Venusaur",
+    "nameEn": "Venusaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 4,
+    "slug": "charmander",
+    "nameEs": "Charmander",
+    "nameEn": "Charmander",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 39,
+      "atk": 52,
+      "def": 43,
+      "spa": 60,
+      "spd": 50,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 5,
+    "slug": "charmeleon",
+    "nameEs": "Charmeleon",
+    "nameEn": "Charmeleon",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 58,
+      "atk": 64,
+      "def": 58,
+      "spa": 80,
+      "spd": 65,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 6,
+    "slug": "charizard",
+    "nameEs": "Charizard",
+    "nameEn": "Charizard",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 7,
+    "slug": "squirtle",
+    "nameEs": "Squirtle",
+    "nameEn": "Squirtle",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 44,
+      "atk": 48,
+      "def": 65,
+      "spa": 50,
+      "spd": 64,
+      "spe": 43
+    }
+  },
+  {
+    "dexNumber": 8,
+    "slug": "wartortle",
+    "nameEs": "Wartortle",
+    "nameEn": "Wartortle",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 59,
+      "atk": 63,
+      "def": 80,
+      "spa": 65,
+      "spd": 80,
+      "spe": 58
+    }
+  },
+  {
+    "dexNumber": 9,
+    "slug": "blastoise",
+    "nameEs": "Blastoise",
+    "nameEn": "Blastoise",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 3,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spa": 85,
+      "spd": 105,
+      "spe": 78
+    }
+  },
+  {
+    "dexNumber": 10,
+    "slug": "caterpie",
+    "nameEs": "Caterpie",
+    "nameEn": "Caterpie",
+    "types": [
+      "bug"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 30,
+      "def": 35,
+      "spa": 20,
+      "spd": 20,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 11,
+    "slug": "metapod",
+    "nameEs": "Metapod",
+    "nameEn": "Metapod",
+    "types": [
+      "bug"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 20,
+      "def": 55,
+      "spa": 25,
+      "spd": 25,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 12,
+    "slug": "butterfree",
+    "nameEs": "Butterfree",
+    "nameEn": "Butterfree",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 45,
+      "def": 50,
+      "spa": 90,
+      "spd": 80,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 13,
+    "slug": "weedle",
+    "nameEs": "Weedle",
+    "nameEn": "Weedle",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spa": 20,
+      "spd": 20,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 14,
+    "slug": "kakuna",
+    "nameEs": "Kakuna",
+    "nameEn": "Kakuna",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 25,
+      "def": 50,
+      "spa": 25,
+      "spd": 25,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 15,
+    "slug": "beedrill",
+    "nameEs": "Beedrill",
+    "nameEn": "Beedrill",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 40,
+      "spa": 45,
+      "spd": 80,
+      "spe": 75
+    }
+  },
+  {
+    "dexNumber": 16,
+    "slug": "pidgey",
+    "nameEs": "Pidgey",
+    "nameEn": "Pidgey",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 40,
+      "spa": 35,
+      "spd": 35,
+      "spe": 56
+    }
+  },
+  {
+    "dexNumber": 17,
+    "slug": "pidgeotto",
+    "nameEs": "Pidgeotto",
+    "nameEn": "Pidgeotto",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 63,
+      "atk": 60,
+      "def": 55,
+      "spa": 50,
+      "spd": 50,
+      "spe": 71
+    }
+  },
+  {
+    "dexNumber": 18,
+    "slug": "pidgeot",
+    "nameEs": "Pidgeot",
+    "nameEn": "Pidgeot",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 3
+    },
+    "baseStats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 75,
+      "spa": 70,
+      "spd": 70,
+      "spe": 101
+    }
+  },
+  {
+    "dexNumber": 19,
+    "slug": "rattata",
+    "nameEs": "Rattata",
+    "nameEn": "Rattata",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 56,
+      "def": 35,
+      "spa": 25,
+      "spd": 35,
+      "spe": 72
+    }
+  },
+  {
+    "dexNumber": 20,
+    "slug": "raticate",
+    "nameEs": "Raticate",
+    "nameEn": "Raticate",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 81,
+      "def": 60,
+      "spa": 50,
+      "spd": 70,
+      "spe": 97
+    }
+  },
+  {
+    "dexNumber": 21,
+    "slug": "spearow",
+    "nameEs": "Spearow",
+    "nameEn": "Spearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 60,
+      "def": 30,
+      "spa": 31,
+      "spd": 31,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 22,
+    "slug": "fearow",
+    "nameEs": "Fearow",
+    "nameEn": "Fearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 65,
+      "spa": 61,
+      "spd": 61,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 23,
+    "slug": "ekans",
+    "nameEs": "Ekans",
+    "nameEn": "Ekans",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 60,
+      "def": 44,
+      "spa": 40,
+      "spd": 54,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 24,
+    "slug": "arbok",
+    "nameEs": "Arbok",
+    "nameEn": "Arbok",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 69,
+      "spa": 65,
+      "spd": 79,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 25,
+    "slug": "pikachu",
+    "nameEs": "Pikachu",
+    "nameEn": "Pikachu",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 55,
+      "def": 40,
+      "spa": 50,
+      "spd": 50,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 26,
+    "slug": "raichu",
+    "nameEs": "Raichu",
+    "nameEn": "Raichu",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 3
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+    }
+  },
+  {
+    "dexNumber": 27,
+    "slug": "sandshrew",
+    "nameEs": "Sandshrew",
+    "nameEn": "Sandshrew",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 85,
+      "spa": 20,
+      "spd": 30,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 28,
+    "slug": "sandslash",
+    "nameEs": "Sandslash",
+    "nameEn": "Sandslash",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 110,
+      "spa": 45,
+      "spd": 55,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 29,
+    "slug": "nidoran-f",
+    "nameEs": "Nidoran♀",
+    "nameEn": "Nidoran♀",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 47,
+      "def": 52,
+      "spa": 40,
+      "spd": 40,
+      "spe": 41
+    }
+  },
+  {
+    "dexNumber": 30,
+    "slug": "nidorina",
+    "nameEs": "Nidorina",
+    "nameEn": "Nidorina",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 62,
+      "def": 67,
+      "spa": 55,
+      "spd": 55,
+      "spe": 56
+    }
+  },
+  {
+    "dexNumber": 31,
+    "slug": "nidoqueen",
+    "nameEs": "Nidoqueen",
+    "nameEn": "Nidoqueen",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 3,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 92,
+      "def": 87,
+      "spa": 75,
+      "spd": 85,
+      "spe": 76
+    }
+  },
+  {
+    "dexNumber": 32,
+    "slug": "nidoran-m",
+    "nameEs": "Nidoran♂",
+    "nameEn": "Nidoran♂",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 46,
+      "atk": 57,
+      "def": 40,
+      "spa": 40,
+      "spd": 40,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 33,
+    "slug": "nidorino",
+    "nameEs": "Nidorino",
+    "nameEn": "Nidorino",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 61,
+      "atk": 72,
+      "def": 57,
+      "spa": 55,
+      "spd": 55,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 34,
+    "slug": "nidoking",
+    "nameEs": "Nidoking",
+    "nameEn": "Nidoking",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 3,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 81,
+      "atk": 102,
+      "def": 77,
+      "spa": 85,
+      "spd": 75,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 35,
+    "slug": "clefairy",
+    "nameEs": "Clefairy",
+    "nameEn": "Clefairy",
+    "types": [
+      "fairy"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 45,
+      "def": 48,
+      "spa": 60,
+      "spd": 65,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 36,
+    "slug": "clefable",
+    "nameEs": "Clefable",
+    "nameEn": "Clefable",
+    "types": [
+      "fairy"
+    ],
+    "evYield": {
+      "hp": 3,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spa": 95,
+      "spd": 90,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 37,
+    "slug": "vulpix",
+    "nameEs": "Vulpix",
+    "nameEn": "Vulpix",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 38,
+      "atk": 41,
+      "def": 40,
+      "spa": 50,
+      "spd": 65,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 38,
+    "slug": "ninetales",
+    "nameEs": "Ninetales",
+    "nameEn": "Ninetales",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 73,
+      "atk": 76,
+      "def": 75,
+      "spa": 81,
+      "spd": 100,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 39,
+    "slug": "jigglypuff",
+    "nameEs": "Jigglypuff",
+    "nameEn": "Jigglypuff",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 115,
+      "atk": 45,
+      "def": 20,
+      "spa": 45,
+      "spd": 25,
+      "spe": 20
+    }
+  },
+  {
+    "dexNumber": 40,
+    "slug": "wigglytuff",
+    "nameEs": "Wigglytuff",
+    "nameEn": "Wigglytuff",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "evYield": {
+      "hp": 3,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 140,
+      "atk": 70,
+      "def": 45,
+      "spa": 85,
+      "spd": 50,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 41,
+    "slug": "zubat",
+    "nameEs": "Zubat",
+    "nameEn": "Zubat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spa": 30,
+      "spd": 40,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 42,
+    "slug": "golbat",
+    "nameEs": "Golbat",
+    "nameEn": "Golbat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 43,
+    "slug": "oddish",
+    "nameEs": "Oddish",
+    "nameEn": "Oddish",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 55,
+      "spa": 75,
+      "spd": 65,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 44,
+    "slug": "gloom",
+    "nameEs": "Gloom",
+    "nameEn": "Gloom",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 70,
+      "spa": 85,
+      "spd": 75,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 45,
+    "slug": "vileplume",
+    "nameEs": "Vileplume",
+    "nameEn": "Vileplume",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 85,
+      "spa": 110,
+      "spd": 90,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 46,
+    "slug": "paras",
+    "nameEs": "Paras",
+    "nameEn": "Paras",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 70,
+      "def": 55,
+      "spa": 45,
+      "spd": 55,
+      "spe": 25
+    }
+  },
+  {
+    "dexNumber": 47,
+    "slug": "parasect",
+    "nameEs": "Parasect",
+    "nameEn": "Parasect",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 80,
+      "spa": 60,
+      "spd": 80,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 48,
+    "slug": "venonat",
+    "nameEs": "Venonat",
+    "nameEn": "Venonat",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 55,
+      "def": 50,
+      "spa": 40,
+      "spd": 55,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 49,
+    "slug": "venomoth",
+    "nameEs": "Venomoth",
+    "nameEn": "Venomoth",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 65,
+      "def": 60,
+      "spa": 90,
+      "spd": 75,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 50,
+    "slug": "diglett",
+    "nameEs": "Diglett",
+    "nameEn": "Diglett",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 10,
+      "atk": 55,
+      "def": 25,
+      "spa": 35,
+      "spd": 45,
+      "spe": 95
+    }
+  },
+  {
+    "dexNumber": 51,
+    "slug": "dugtrio",
+    "nameEs": "Dugtrio",
+    "nameEn": "Dugtrio",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 100,
+      "def": 50,
+      "spa": 50,
+      "spd": 70,
+      "spe": 120
+    }
+  },
+  {
+    "dexNumber": 52,
+    "slug": "meowth",
+    "nameEs": "Meowth",
+    "nameEn": "Meowth",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spa": 40,
+      "spd": 40,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 53,
+    "slug": "persian",
+    "nameEs": "Persian",
+    "nameEn": "Persian",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 70,
+      "def": 60,
+      "spa": 65,
+      "spd": 65,
+      "spe": 115
+    }
+  },
+  {
+    "dexNumber": 54,
+    "slug": "psyduck",
+    "nameEs": "Psyduck",
+    "nameEn": "Psyduck",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 52,
+      "def": 48,
+      "spa": 65,
+      "spd": 50,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 55,
+    "slug": "golduck",
+    "nameEs": "Golduck",
+    "nameEn": "Golduck",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 78,
+      "spa": 95,
+      "spd": 80,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 56,
+    "slug": "mankey",
+    "nameEs": "Mankey",
+    "nameEn": "Mankey",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 35,
+      "spa": 35,
+      "spd": 45,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 57,
+    "slug": "primeape",
+    "nameEs": "Primeape",
+    "nameEn": "Primeape",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 105,
+      "def": 60,
+      "spa": 60,
+      "spd": 70,
+      "spe": 95
+    }
+  },
+  {
+    "dexNumber": 58,
+    "slug": "growlithe",
+    "nameEs": "Growlithe",
+    "nameEn": "Growlithe",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 70,
+      "def": 45,
+      "spa": 70,
+      "spd": 50,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 59,
+    "slug": "arcanine",
+    "nameEs": "Arcanine",
+    "nameEn": "Arcanine",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 110,
+      "def": 80,
+      "spa": 100,
+      "spd": 80,
+      "spe": 95
+    }
+  },
+  {
+    "dexNumber": 60,
+    "slug": "poliwag",
+    "nameEs": "Poliwag",
+    "nameEn": "Poliwag",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 50,
+      "def": 40,
+      "spa": 40,
+      "spd": 40,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 61,
+    "slug": "poliwhirl",
+    "nameEs": "Poliwhirl",
+    "nameEn": "Poliwhirl",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 65,
+      "spa": 50,
+      "spd": 50,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 62,
+    "slug": "poliwrath",
+    "nameEs": "Poliwrath",
+    "nameEn": "Poliwrath",
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 3,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 95,
+      "def": 95,
+      "spa": 70,
+      "spd": 90,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 63,
+    "slug": "abra",
+    "nameEs": "Abra",
+    "nameEn": "Abra",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 25,
+      "atk": 20,
+      "def": 15,
+      "spa": 105,
+      "spd": 55,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 64,
+    "slug": "kadabra",
+    "nameEs": "Kadabra",
+    "nameEn": "Kadabra",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spa": 120,
+      "spd": 70,
+      "spe": 105
+    }
+  },
+  {
+    "dexNumber": 65,
+    "slug": "alakazam",
+    "nameEs": "Alakazam",
+    "nameEn": "Alakazam",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 45,
+      "spa": 135,
+      "spd": 95,
+      "spe": 120
+    }
+  },
+  {
+    "dexNumber": 66,
+    "slug": "machop",
+    "nameEs": "Machop",
+    "nameEn": "Machop",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 50,
+      "spa": 35,
+      "spd": 35,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 67,
+    "slug": "machoke",
+    "nameEs": "Machoke",
+    "nameEn": "Machoke",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 68,
+    "slug": "machamp",
+    "nameEs": "Machamp",
+    "nameEn": "Machamp",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 3,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 130,
+      "def": 80,
+      "spa": 65,
+      "spd": 85,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 69,
+    "slug": "bellsprout",
+    "nameEs": "Bellsprout",
+    "nameEn": "Bellsprout",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 35,
+      "spa": 70,
+      "spd": 30,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 70,
+    "slug": "weepinbell",
+    "nameEs": "Weepinbell",
+    "nameEn": "Weepinbell",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 50,
+      "spa": 85,
+      "spd": 45,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 71,
+    "slug": "victreebel",
+    "nameEs": "Victreebel",
+    "nameEn": "Victreebel",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 3,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 100,
+      "spd": 70,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 72,
+    "slug": "tentacool",
+    "nameEs": "Tentacool",
+    "nameEn": "Tentacool",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 40,
+      "def": 35,
+      "spa": 50,
+      "spd": 100,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 73,
+    "slug": "tentacruel",
+    "nameEs": "Tentacruel",
+    "nameEn": "Tentacruel",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 70,
+      "def": 65,
+      "spa": 80,
+      "spd": 120,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 74,
+    "slug": "geodude",
+    "nameEs": "Geodude",
+    "nameEn": "Geodude",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 100,
+      "spa": 30,
+      "spd": 30,
+      "spe": 20
+    }
+  },
+  {
+    "dexNumber": 75,
+    "slug": "graveler",
+    "nameEs": "Graveler",
+    "nameEn": "Graveler",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 95,
+      "def": 115,
+      "spa": 45,
+      "spd": 45,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 76,
+    "slug": "golem",
+    "nameEs": "Golem",
+    "nameEn": "Golem",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 3,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 130,
+      "spa": 55,
+      "spd": 65,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 77,
+    "slug": "ponyta",
+    "nameEs": "Ponyta",
+    "nameEn": "Ponyta",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 85,
+      "def": 55,
+      "spa": 65,
+      "spd": 65,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 78,
+    "slug": "rapidash",
+    "nameEs": "Rapidash",
+    "nameEn": "Rapidash",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 100,
+      "def": 70,
+      "spa": 80,
+      "spd": 80,
+      "spe": 105
+    }
+  },
+  {
+    "dexNumber": 79,
+    "slug": "slowpoke",
+    "nameEs": "Slowpoke",
+    "nameEn": "Slowpoke",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 65,
+      "def": 65,
+      "spa": 40,
+      "spd": 40,
+      "spe": 15
+    }
+  },
+  {
+    "dexNumber": 80,
+    "slug": "slowbro",
+    "nameEs": "Slowbro",
+    "nameEn": "Slowbro",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 110,
+      "spa": 100,
+      "spd": 80,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 81,
+    "slug": "magnemite",
+    "nameEs": "Magnemite",
+    "nameEn": "Magnemite",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 25,
+      "atk": 35,
+      "def": 70,
+      "spa": 95,
+      "spd": 55,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 82,
+    "slug": "magneton",
+    "nameEs": "Magneton",
+    "nameEn": "Magneton",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 60,
+      "def": 95,
+      "spa": 120,
+      "spd": 70,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 83,
+    "slug": "farfetchd",
+    "nameEs": "Farfetch'd",
+    "nameEn": "Farfetch'd",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 52,
+      "atk": 90,
+      "def": 55,
+      "spa": 58,
+      "spd": 62,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 84,
+    "slug": "doduo",
+    "nameEs": "Doduo",
+    "nameEn": "Doduo",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 85,
+      "def": 45,
+      "spa": 35,
+      "spd": 35,
+      "spe": 75
+    }
+  },
+  {
+    "dexNumber": 85,
+    "slug": "dodrio",
+    "nameEs": "Dodrio",
+    "nameEn": "Dodrio",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 110,
+      "def": 70,
+      "spa": 60,
+      "spd": 60,
+      "spe": 110
+    }
+  },
+  {
+    "dexNumber": 86,
+    "slug": "seel",
+    "nameEs": "Seel",
+    "nameEn": "Seel",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 45,
+      "def": 55,
+      "spa": 45,
+      "spd": 70,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 87,
+    "slug": "dewgong",
+    "nameEs": "Dewgong",
+    "nameEn": "Dewgong",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 70,
+      "def": 80,
+      "spa": 70,
+      "spd": 95,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 88,
+    "slug": "grimer",
+    "nameEs": "Grimer",
+    "nameEn": "Grimer",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 50,
+      "spa": 40,
+      "spd": 50,
+      "spe": 25
+    }
+  },
+  {
+    "dexNumber": 89,
+    "slug": "muk",
+    "nameEs": "Muk",
+    "nameEn": "Muk",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 105,
+      "atk": 105,
+      "def": 75,
+      "spa": 65,
+      "spd": 100,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 90,
+    "slug": "shellder",
+    "nameEs": "Shellder",
+    "nameEn": "Shellder",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 65,
+      "def": 100,
+      "spa": 45,
+      "spd": 25,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 91,
+    "slug": "cloyster",
+    "nameEs": "Cloyster",
+    "nameEn": "Cloyster",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 95,
+      "def": 180,
+      "spa": 85,
+      "spd": 45,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 92,
+    "slug": "gastly",
+    "nameEs": "Gastly",
+    "nameEn": "Gastly",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 35,
+      "def": 30,
+      "spa": 100,
+      "spd": 35,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 93,
+    "slug": "haunter",
+    "nameEs": "Haunter",
+    "nameEn": "Haunter",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 45,
+      "spa": 115,
+      "spd": 55,
+      "spe": 95
+    }
+  },
+  {
+    "dexNumber": 94,
+    "slug": "gengar",
+    "nameEs": "Gengar",
+    "nameEn": "Gengar",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 75,
+      "spe": 110
+    }
+  },
+  {
+    "dexNumber": 95,
+    "slug": "onix",
+    "nameEs": "Onix",
+    "nameEn": "Onix",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 45,
+      "def": 160,
+      "spa": 30,
+      "spd": 45,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 96,
+    "slug": "drowzee",
+    "nameEs": "Drowzee",
+    "nameEn": "Drowzee",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 48,
+      "def": 45,
+      "spa": 43,
+      "spd": 90,
+      "spe": 42
+    }
+  },
+  {
+    "dexNumber": 97,
+    "slug": "hypno",
+    "nameEs": "Hypno",
+    "nameEn": "Hypno",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 85,
+      "atk": 73,
+      "def": 70,
+      "spa": 73,
+      "spd": 115,
+      "spe": 67
+    }
+  },
+  {
+    "dexNumber": 98,
+    "slug": "krabby",
+    "nameEs": "Krabby",
+    "nameEn": "Krabby",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 105,
+      "def": 90,
+      "spa": 25,
+      "spd": 25,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 99,
+    "slug": "kingler",
+    "nameEs": "Kingler",
+    "nameEn": "Kingler",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 130,
+      "def": 115,
+      "spa": 50,
+      "spd": 50,
+      "spe": 75
+    }
+  },
+  {
+    "dexNumber": 100,
+    "slug": "voltorb",
+    "nameEs": "Voltorb",
+    "nameEn": "Voltorb",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 30,
+      "def": 50,
+      "spa": 55,
+      "spd": 55,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 101,
+    "slug": "electrode",
+    "nameEs": "Electrode",
+    "nameEn": "Electrode",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 70,
+      "spa": 80,
+      "spd": 80,
+      "spe": 150
+    }
+  },
+  {
+    "dexNumber": 102,
+    "slug": "exeggcute",
+    "nameEs": "Exeggcute",
+    "nameEn": "Exeggcute",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 40,
+      "def": 80,
+      "spa": 60,
+      "spd": 45,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 103,
+    "slug": "exeggutor",
+    "nameEs": "Exeggutor",
+    "nameEn": "Exeggutor",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 95,
+      "atk": 95,
+      "def": 85,
+      "spa": 125,
+      "spd": 75,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 104,
+    "slug": "cubone",
+    "nameEs": "Cubone",
+    "nameEn": "Cubone",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 50,
+      "def": 95,
+      "spa": 40,
+      "spd": 50,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 105,
+    "slug": "marowak",
+    "nameEs": "Marowak",
+    "nameEn": "Marowak",
+    "types": [
+      "ground"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 80,
+      "def": 110,
+      "spa": 50,
+      "spd": 80,
+      "spe": 45
+    }
+  },
+  {
+    "dexNumber": 106,
+    "slug": "hitmonlee",
+    "nameEs": "Hitmonlee",
+    "nameEn": "Hitmonlee",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 120,
+      "def": 53,
+      "spa": 35,
+      "spd": 110,
+      "spe": 87
+    }
+  },
+  {
+    "dexNumber": 107,
+    "slug": "hitmonchan",
+    "nameEs": "Hitmonchan",
+    "nameEn": "Hitmonchan",
+    "types": [
+      "fighting"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 105,
+      "def": 79,
+      "spa": 35,
+      "spd": 110,
+      "spe": 76
+    }
+  },
+  {
+    "dexNumber": 108,
+    "slug": "lickitung",
+    "nameEs": "Lickitung",
+    "nameEn": "Lickitung",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 55,
+      "def": 75,
+      "spa": 60,
+      "spd": 75,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 109,
+    "slug": "koffing",
+    "nameEs": "Koffing",
+    "nameEn": "Koffing",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 65,
+      "def": 95,
+      "spa": 60,
+      "spd": 45,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 110,
+    "slug": "weezing",
+    "nameEs": "Weezing",
+    "nameEn": "Weezing",
+    "types": [
+      "poison"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 120,
+      "spa": 85,
+      "spd": 70,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 111,
+    "slug": "rhyhorn",
+    "nameEs": "Rhyhorn",
+    "nameEn": "Rhyhorn",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 85,
+      "def": 95,
+      "spa": 30,
+      "spd": 30,
+      "spe": 25
+    }
+  },
+  {
+    "dexNumber": 112,
+    "slug": "rhydon",
+    "nameEs": "Rhydon",
+    "nameEn": "Rhydon",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 105,
+      "atk": 130,
+      "def": 120,
+      "spa": 45,
+      "spd": 45,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 113,
+    "slug": "chansey",
+    "nameEs": "Chansey",
+    "nameEn": "Chansey",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 250,
+      "atk": 5,
+      "def": 5,
+      "spa": 35,
+      "spd": 105,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 114,
+    "slug": "tangela",
+    "nameEs": "Tangela",
+    "nameEn": "Tangela",
+    "types": [
+      "grass"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 55,
+      "def": 115,
+      "spa": 100,
+      "spd": 40,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 115,
+    "slug": "kangaskhan",
+    "nameEs": "Kangaskhan",
+    "nameEn": "Kangaskhan",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 105,
+      "atk": 95,
+      "def": 80,
+      "spa": 40,
+      "spd": 80,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 116,
+    "slug": "horsea",
+    "nameEs": "Horsea",
+    "nameEn": "Horsea",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 40,
+      "def": 70,
+      "spa": 70,
+      "spd": 25,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 117,
+    "slug": "seadra",
+    "nameEs": "Seadra",
+    "nameEn": "Seadra",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 65,
+      "def": 95,
+      "spa": 95,
+      "spd": 45,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 118,
+    "slug": "goldeen",
+    "nameEs": "Goldeen",
+    "nameEn": "Goldeen",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 67,
+      "def": 60,
+      "spa": 35,
+      "spd": 50,
+      "spe": 63
+    }
+  },
+  {
+    "dexNumber": 119,
+    "slug": "seaking",
+    "nameEs": "Seaking",
+    "nameEn": "Seaking",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 92,
+      "def": 65,
+      "spa": 65,
+      "spd": 80,
+      "spe": 68
+    }
+  },
+  {
+    "dexNumber": 120,
+    "slug": "staryu",
+    "nameEs": "Staryu",
+    "nameEn": "Staryu",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 45,
+      "def": 55,
+      "spa": 70,
+      "spd": 55,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 121,
+    "slug": "starmie",
+    "nameEs": "Starmie",
+    "nameEn": "Starmie",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 75,
+      "def": 85,
+      "spa": 100,
+      "spd": 85,
+      "spe": 115
+    }
+  },
+  {
+    "dexNumber": 122,
+    "slug": "mr-mime",
+    "nameEs": "Mr. Mime",
+    "nameEn": "Mr. Mime",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 65,
+      "spa": 100,
+      "spd": 120,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 123,
+    "slug": "scyther",
+    "nameEs": "Scyther",
+    "nameEn": "Scyther",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 80,
+      "spa": 55,
+      "spd": 80,
+      "spe": 105
+    }
+  },
+  {
+    "dexNumber": 124,
+    "slug": "jynx",
+    "nameEs": "Jynx",
+    "nameEn": "Jynx",
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 50,
+      "def": 35,
+      "spa": 115,
+      "spd": 95,
+      "spe": 95
+    }
+  },
+  {
+    "dexNumber": 125,
+    "slug": "electabuzz",
+    "nameEs": "Electabuzz",
+    "nameEn": "Electabuzz",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 83,
+      "def": 57,
+      "spa": 95,
+      "spd": 85,
+      "spe": 105
+    }
+  },
+  {
+    "dexNumber": 126,
+    "slug": "magmar",
+    "nameEs": "Magmar",
+    "nameEn": "Magmar",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 95,
+      "def": 57,
+      "spa": 100,
+      "spd": 85,
+      "spe": 93
+    }
+  },
+  {
+    "dexNumber": 127,
+    "slug": "pinsir",
+    "nameEs": "Pinsir",
+    "nameEn": "Pinsir",
+    "types": [
+      "bug"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 125,
+      "def": 100,
+      "spa": 55,
+      "spd": 70,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 128,
+    "slug": "tauros",
+    "nameEs": "Tauros",
+    "nameEn": "Tauros",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 95,
+      "spa": 40,
+      "spd": 70,
+      "spe": 110
+    }
+  },
+  {
+    "dexNumber": 129,
+    "slug": "magikarp",
+    "nameEs": "Magikarp",
+    "nameEn": "Magikarp",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 1
+    },
+    "baseStats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 55,
+      "spa": 15,
+      "spd": 20,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 130,
+    "slug": "gyarados",
+    "nameEs": "Gyarados",
+    "nameEn": "Gyarados",
+    "types": [
+      "water",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 95,
+      "atk": 125,
+      "def": 79,
+      "spa": 60,
+      "spd": 100,
+      "spe": 81
+    }
+  },
+  {
+    "dexNumber": 131,
+    "slug": "lapras",
+    "nameEs": "Lapras",
+    "nameEn": "Lapras",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 130,
+      "atk": 85,
+      "def": 80,
+      "spa": 85,
+      "spd": 95,
+      "spe": 60
+    }
+  },
+  {
+    "dexNumber": 132,
+    "slug": "ditto",
+    "nameEs": "Ditto",
+    "nameEn": "Ditto",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 48,
+      "atk": 48,
+      "def": 48,
+      "spa": 48,
+      "spd": 48,
+      "spe": 48
+    }
+  },
+  {
+    "dexNumber": 133,
+    "slug": "eevee",
+    "nameEs": "Eevee",
+    "nameEn": "Eevee",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 55,
+      "def": 50,
+      "spa": 45,
+      "spd": 65,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 134,
+    "slug": "vaporeon",
+    "nameEs": "Vaporeon",
+    "nameEn": "Vaporeon",
+    "types": [
+      "water"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 130,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 135,
+    "slug": "jolteon",
+    "nameEs": "Jolteon",
+    "nameEn": "Jolteon",
+    "types": [
+      "electric"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 130
+    }
+  },
+  {
+    "dexNumber": 136,
+    "slug": "flareon",
+    "nameEs": "Flareon",
+    "nameEn": "Flareon",
+    "types": [
+      "fire"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spa": 95,
+      "spd": 110,
+      "spe": 65
+    }
+  },
+  {
+    "dexNumber": 137,
+    "slug": "porygon",
+    "nameEs": "Porygon",
+    "nameEn": "Porygon",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 1,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 70,
+      "spa": 85,
+      "spd": 75,
+      "spe": 40
+    }
+  },
+  {
+    "dexNumber": 138,
+    "slug": "omanyte",
+    "nameEs": "Omanyte",
+    "nameEn": "Omanyte",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 35,
+      "atk": 40,
+      "def": 100,
+      "spa": 90,
+      "spd": 55,
+      "spe": 35
+    }
+  },
+  {
+    "dexNumber": 139,
+    "slug": "omastar",
+    "nameEs": "Omastar",
+    "nameEn": "Omastar",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 70,
+      "atk": 60,
+      "def": 125,
+      "spa": 115,
+      "spd": 70,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 140,
+    "slug": "kabuto",
+    "nameEs": "Kabuto",
+    "nameEn": "Kabuto",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 30,
+      "atk": 80,
+      "def": 90,
+      "spa": 55,
+      "spd": 45,
+      "spe": 55
+    }
+  },
+  {
+    "dexNumber": 141,
+    "slug": "kabutops",
+    "nameEs": "Kabutops",
+    "nameEn": "Kabutops",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 60,
+      "atk": 115,
+      "def": 105,
+      "spa": 65,
+      "spd": 70,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 142,
+    "slug": "aerodactyl",
+    "nameEs": "Aerodactyl",
+    "nameEn": "Aerodactyl",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 60,
+      "spd": 75,
+      "spe": 130
+    }
+  },
+  {
+    "dexNumber": 143,
+    "slug": "snorlax",
+    "nameEs": "Snorlax",
+    "nameEn": "Snorlax",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 160,
+      "atk": 110,
+      "def": 65,
+      "spa": 65,
+      "spd": 110,
+      "spe": 30
+    }
+  },
+  {
+    "dexNumber": 144,
+    "slug": "articuno",
+    "nameEs": "Articuno",
+    "nameEn": "Articuno",
+    "types": [
+      "ice",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 3,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 85,
+      "def": 100,
+      "spa": 95,
+      "spd": 125,
+      "spe": 85
+    }
+  },
+  {
+    "dexNumber": 145,
+    "slug": "zapdos",
+    "nameEs": "Zapdos",
+    "nameEn": "Zapdos",
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 90,
+      "def": 85,
+      "spa": 125,
+      "spd": 90,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 146,
+    "slug": "moltres",
+    "nameEs": "Moltres",
+    "nameEn": "Moltres",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 100,
+      "def": 90,
+      "spa": 125,
+      "spd": 85,
+      "spe": 90
+    }
+  },
+  {
+    "dexNumber": 147,
+    "slug": "dratini",
+    "nameEs": "Dratini",
+    "nameEn": "Dratini",
+    "types": [
+      "dragon"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 1,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 41,
+      "atk": 64,
+      "def": 45,
+      "spa": 50,
+      "spd": 50,
+      "spe": 50
+    }
+  },
+  {
+    "dexNumber": 148,
+    "slug": "dragonair",
+    "nameEs": "Dragonair",
+    "nameEn": "Dragonair",
+    "types": [
+      "dragon"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 2,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 61,
+      "atk": 84,
+      "def": 65,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    }
+  },
+  {
+    "dexNumber": 149,
+    "slug": "dragonite",
+    "nameEs": "Dragonite",
+    "nameEn": "Dragonite",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 3,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 91,
+      "atk": 134,
+      "def": 95,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    }
+  },
+  {
+    "dexNumber": 150,
+    "slug": "mewtwo",
+    "nameEs": "Mewtwo",
+    "nameEn": "Mewtwo",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 3,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 106,
+      "atk": 110,
+      "def": 90,
+      "spa": 154,
+      "spd": 90,
+      "spe": 130
+    }
+  },
+  {
+    "dexNumber": 151,
+    "slug": "mew",
+    "nameEs": "Mew",
+    "nameEn": "Mew",
+    "types": [
+      "psychic"
+    ],
+    "evYield": {
+      "hp": 3,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    }
+  },
+  {
+    "dexNumber": 206,
+    "slug": "dunsparce",
+    "nameEs": "Dunsparce",
+    "nameEn": "Dunsparce",
+    "types": [
+      "normal"
+    ],
+    "evYield": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "baseStats": {
+      "hp": 100,
+      "atk": 70,
+      "def": 70,
+      "spa": 65,
+      "spd": 65,
+      "spe": 45
+    }
+  }
+]
