@@ -155,8 +155,194 @@ export function EvYieldTable({ activePokemon, onInspectSpecies }: EvYieldTablePr
         </div>
       </div>
 
-      {/* Buscador + Encabezados clicables por stat (réplica exacta de la tabla del Figma) */}
-      <div className="overflow-x-auto">
+      {/* Vista Móvil sin scroll horizontal (< md) */}
+      <div className="space-y-3 md:hidden">
+        {/* Buscador full-width */}
+        <div className="relative flex items-center">
+          <Search className="pointer-events-none absolute left-3 h-4 w-4 text-[#9CA3AF]" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder={viewMode === 'pokedex' ? 'Buscar Pokémon o #...' : 'Buscar ruta o Pokémon...'}
+            className="h-10 w-full rounded-xl border border-[#323846] bg-[#1A1D24] pr-9 pl-9 text-sm font-medium text-white placeholder-[#6B7280] outline-none transition focus:border-[#52F1AA]"
+          />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              aria-label="Limpiar búsqueda"
+              className="absolute right-2.5 rounded p-1 text-[#9CA3AF] hover:text-white"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          )}
+        </div>
+
+        {/* Filtros de stat en cuadrícula 3x2 */}
+        <div className="grid grid-cols-3 gap-1.5">
+          {STAT_ORDER.map((stat) => {
+            const meta = STAT_META[stat];
+            const isSelected = selectedStat === stat;
+            return (
+              <button
+                key={stat}
+                type="button"
+                onClick={() => toggleStatFilter(stat)}
+                className={`flex h-9 items-center justify-center gap-1.5 rounded-xl border text-xs font-bold transition ${
+                  isSelected
+                    ? 'border-white/75 bg-[#2E3440] text-white shadow'
+                    : 'border-[#323846] bg-[#1A1D24] text-[#D1D5DB]'
+                }`}
+              >
+                <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: meta.hex }} />
+                <span>{meta.tableHeaderEs}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Lista vertical compacta sin desbordamiento horizontal */}
+        <div className="custom-scrollbar flex max-h-[380px] flex-col gap-2 overflow-y-auto pr-0.5">
+          {viewMode === 'pokedex' ? (
+            filteredSpecies.length === 0 ? (
+              <div className="rounded-xl border border-dashed border-[#323846] bg-[#1A1D24]/60 py-8 text-center text-sm text-[#9CA3AF]">
+                No hay Pokémon que coincidan con tu búsqueda.
+              </div>
+            ) : (
+              filteredSpecies.map((sp) => {
+                const yieldStats = STAT_ORDER.filter((s) => sp.evYield[s] > 0);
+                return (
+                  <div
+                    key={sp.dexNumber}
+                    className="flex items-center justify-between gap-2.5 rounded-xl border border-[#2F3542] bg-[#1A1D24] p-2.5"
+                  >
+                    <div className="flex min-w-0 flex-1 items-center gap-2.5">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#232730]">
+                        <PokemonSprite dexNumber={sp.dexNumber} name={sp.nameEs} size={38} />
+                      </div>
+
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-1.5">
+                          <p className="truncate text-sm font-bold text-white">{sp.nameEs}</p>
+                          <span className="font-mono-tabular shrink-0 text-[10px] text-[#9CA3AF]">
+                            #{String(sp.dexNumber).padStart(3, '0')}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => onInspectSpecies(sp.dexNumber, 'encounters')}
+                            aria-label={`Inspeccionar ${sp.nameEs} en PokéAPI`}
+                            className="ml-auto flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[#9CA3AF] hover:bg-[#232730] hover:text-[#79D9E9]"
+                          >
+                            <Info className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+
+                        <div className="mt-1 flex flex-wrap gap-1">
+                          {yieldStats.map((stat) => {
+                            const meta = STAT_META[stat];
+                            const baseVal = sp.evYield[stat];
+                            const effectiveVal = baseVal * multiplier;
+                            return (
+                              <span
+                                key={stat}
+                                style={{ backgroundColor: meta.hex, color: '#0B0F17' }}
+                                className="font-mono-tabular rounded-md px-2 py-0.5 text-[11px] font-extrabold"
+                              >
+                                +{baseVal} {meta.shortEs}
+                                {multiplier > 1 ? ` → +${effectiveVal}` : ''}
+                              </span>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => registerKo(sp.dexNumber)}
+                      className="flex h-11 shrink-0 items-center justify-center rounded-xl bg-[#52F1AA] px-3.5 text-xs font-extrabold text-[#0B0F17] transition active:scale-95"
+                    >
+                      + KO
+                    </button>
+                  </div>
+                );
+              })
+            )
+          ) : filteredSpots.length === 0 ? (
+            <div className="rounded-xl border border-dashed border-[#323846] bg-[#1A1D24]/60 py-8 text-center text-sm text-[#9CA3AF]">
+              No hay rutas registradas para este filtro.
+            </div>
+          ) : (
+            filteredSpots.map((spot) => {
+              const sp = SPECIES_BY_DEX[spot.dexNumber];
+              if (!sp) return null;
+              const methodInfo = METHOD_BADGE[spot.method];
+              const MethodIcon = methodInfo.Icon;
+              const statMeta = STAT_META[spot.primaryStat];
+              const baseYield = sp.evYield[spot.primaryStat];
+
+              return (
+                <div
+                  key={spot.id}
+                  className="flex flex-col gap-2 rounded-xl border border-[#2F3542] bg-[#1A1D24] p-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex min-w-0 items-center gap-2.5">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#232730]">
+                        <PokemonSprite dexNumber={sp.dexNumber} name={sp.nameEs} size={38} />
+                      </div>
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span className="text-sm font-bold text-white">{sp.nameEs}</span>
+                          <span
+                            style={{ backgroundColor: statMeta.hex, color: '#0B0F17' }}
+                            className="font-mono-tabular rounded px-1.5 py-0.5 text-[11px] font-extrabold"
+                          >
+                            +{baseYield * multiplier} {statMeta.shortEs}
+                          </span>
+                          {spot.isPureSpot && (
+                            <span className="inline-flex items-center gap-0.5 rounded bg-[#52F1AA]/15 px-1.5 py-0.5 text-[10px] font-bold text-[#52F1AA]">
+                              <Sparkles className="h-2.5 w-2.5" />
+                              100% Puro
+                            </span>
+                          )}
+                        </div>
+                        <p className="mt-0.5 truncate text-xs font-semibold text-[#D1D5DB]">
+                          {spot.locationEs}
+                        </p>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => registerKo(sp.dexNumber)}
+                      className="flex h-10 shrink-0 items-center justify-center rounded-xl bg-[#52F1AA] px-3 text-xs font-extrabold text-[#0B0F17] active:scale-95"
+                    >
+                      + KO
+                    </button>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] text-[#9CA3AF]">
+                    <span className="inline-flex items-center gap-1">
+                      <MethodIcon className="h-3 w-3" />
+                      {methodInfo.label} · {spot.encounterRatePct}% · Nv.{spot.levelRange[0]}–
+                      {spot.levelRange[1]}
+                    </span>
+                    <span className="font-mono-tabular rounded bg-[#232730] px-1.5 py-0.5 text-[10px] font-semibold text-[#D1D5DB]">
+                      {spot.editions.join('/')}
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-[#9CA3AF]">{spot.notesEs}</p>
+                </div>
+              );
+            })
+          )}
+        </div>
+      </div>
+
+      {/* Buscador + Encabezados clicables por stat (réplica exacta de la tabla del Figma en tablet/desktop) */}
+      <div className="hidden overflow-x-auto md:block">
         <div className="min-w-[660px]">
           <div className="grid grid-cols-[minmax(195px,1.5fr)_repeat(6,minmax(62px,1fr))_88px] items-center gap-2 pb-2">
             {/* Buscador Pokémon */}

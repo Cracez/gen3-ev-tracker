@@ -20,6 +20,7 @@ import { useTrackerStore } from '@/store/useTrackerStore';
 interface BoxPanelProps {
   onCreatePokemon: () => void;
   onEditPokemon: (pokemon: TrainingPokemon) => void;
+  onSelectPokemon?: () => void;
   onCloseDrawer?: () => void;
   isDrawer?: boolean;
 }
@@ -27,6 +28,7 @@ interface BoxPanelProps {
 export function BoxPanel({
   onCreatePokemon,
   onEditPokemon,
+  onSelectPokemon,
   onCloseDrawer,
   isDrawer = false,
 }: BoxPanelProps) {
@@ -118,6 +120,7 @@ export function BoxPanel({
                   type="button"
                   onClick={() => {
                     setActivePokemon(mon.id);
+                    onSelectPokemon?.();
                     onCloseDrawer?.();
                   }}
                   className="flex min-w-0 flex-1 items-center gap-3 text-left"

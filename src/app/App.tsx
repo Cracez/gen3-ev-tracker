@@ -7,6 +7,7 @@ import {
   Plus,
   RotateCcw,
   Swords,
+  UserRound,
   WifiOff,
   X,
 } from 'lucide-react';
@@ -24,7 +25,8 @@ import { PokemonFormModal } from '@/features/pokemon-form/PokemonFormModal';
 import { EvYieldTable } from '@/features/route-finder/EvYieldTable';
 import { useTrackerStore } from '@/store/useTrackerStore';
 
-type MobileTab = 'counters' | 'combat' | 'box';
+type MobileView = 'trainer' | 'box';
+type MobileSection = 'profile' | 'pokedex' | 'stats';
 
 export function App() {
   const pokemonList = useTrackerStore((s) => s.pokemonList);
@@ -34,7 +36,22 @@ export function App() {
   const togglePokerus = useTrackerStore((s) => s.togglePokerus);
   const toggleMachoBrace = useTrackerStore((s) => s.toggleMachoBrace);
 
-  const [mobileTab, setMobileTab] = useState<MobileTab>('counters');
+  const [mobileView, setMobileView] = useState<MobileView>('trainer');
+  const [activeMobileSection, setActiveMobileSection] = useState<MobileSection>('profile');
+
+  const jumpToMobileSection = (section: MobileSection) => {
+    setMobileView('trainer');
+    setActiveMobileSection(section);
+    requestAnimationFrame(() => {
+      const targetId =
+        section === 'profile'
+          ? 'mobile-profile'
+          : section === 'pokedex'
+            ? 'mobile-pokedex'
+            : 'mobile-stats';
+      document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  };
   const [isBoxDrawerOpen, setIsBoxDrawerOpen] = useState(false);
   const [modalState, setModalState] = useState<
     | { open: false }
@@ -198,49 +215,54 @@ export function App() {
             </div>
           </div>
 
-          {/* Mobile Layout (< lg): Pestañas ergonómicas de una mano */}
+          {/* Mobile Layout (< lg): Landing vertical Perfil -> Pokédex/EVs -> Stats, y vista Mi Caja */}
           <div className="lg:hidden">
-            {mobileTab === 'counters' && (
+            {mobileView === 'trainer' ? (
               <div className="flex flex-col gap-4">
-                <StatCounterGrid pokemon={activePokemon} />
-                <PokemonSidebarCard
-                  pokemon={activePokemon}
-                  onEditPokemon={() =>
-                    setModalState({ open: true, mode: 'edit', pokemon: activePokemon })
-                  }
-                  onCreatePokemon={() => setModalState({ open: true, mode: 'create' })}
-                  onInspectActive={() =>
-                    setInspectorState({
-                      open: true,
-                      dexNumber: activePokemon.dexNumber,
-                      isInspectingActive: true,
-                      initialTab: 'stats',
-                    })
-                  }
-                />
+                <div id="mobile-profile" className="scroll-mt-20">
+                  <PokemonSidebarCard
+                    compactMobile
+                    pokemon={activePokemon}
+                    onEditPokemon={() =>
+                      setModalState({ open: true, mode: 'edit', pokemon: activePokemon })
+                    }
+                    onCreatePokemon={() => setModalState({ open: true, mode: 'create' })}
+                    onInspectActive={() =>
+                      setInspectorState({
+                        open: true,
+                        dexNumber: activePokemon.dexNumber,
+                        isInspectingActive: true,
+                        initialTab: 'stats',
+                      })
+                    }
+                  />
+                </div>
+
+                <div id="mobile-pokedex" className="scroll-mt-20">
+                  <EvYieldTable
+                    activePokemon={activePokemon}
+                    onInspectSpecies={(dexNumber, initialTab = 'encounters') =>
+                      setInspectorState({
+                        open: true,
+                        dexNumber,
+                        isInspectingActive: false,
+                        initialTab,
+                      })
+                    }
+                  />
+                </div>
+
+                <div id="mobile-stats" className="scroll-mt-20">
+                  <StatCounterGrid pokemon={activePokemon} />
+                </div>
               </div>
-            )}
-
-            {mobileTab === 'combat' && (
-              <EvYieldTable
-                activePokemon={activePokemon}
-                onInspectSpecies={(dexNumber, initialTab = 'encounters') =>
-                  setInspectorState({
-                    open: true,
-                    dexNumber,
-                    isInspectingActive: false,
-                    initialTab,
-                  })
-                }
-              />
-            )}
-
-            {mobileTab === 'box' && (
+            ) : (
               <BoxPanel
                 onCreatePokemon={() => setModalState({ open: true, mode: 'create' })}
                 onEditPokemon={(mon) =>
                   setModalState({ open: true, mode: 'edit', pokemon: mon })
                 }
+                onSelectPokemon={() => jumpToMobileSection('profile')}
               />
             )}
           </div>
@@ -252,34 +274,51 @@ export function App() {
         aria-label="Navegación principal móvil"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-[#2F3542] bg-[#111318]/95 backdrop-blur-md lg:hidden"
       >
-        <div className="grid grid-cols-3">
+        <div className="grid grid-cols-4">
           <button
             type="button"
-            onClick={() => setMobileTab('counters')}
+            onClick={() => jumpToMobileSection('profile')}
             className={`flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold transition ${
-              mobileTab === 'counters' ? 'text-[#52F1AA]' : 'text-[#9CA3AF]'
+              mobileView === 'trainer' && activeMobileSection === 'profile'
+                ? 'text-[#52F1AA]'
+                : 'text-[#9CA3AF]'
             }`}
           >
-            <BarChart3 className="h-5 w-5" />
-            <span>Contadores</span>
+            <UserRound className="h-5 w-5" />
+            <span>Perfil</span>
           </button>
 
           <button
             type="button"
-            onClick={() => setMobileTab('combat')}
+            onClick={() => jumpToMobileSection('pokedex')}
             className={`flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold transition ${
-              mobileTab === 'combat' ? 'text-[#52F1AA]' : 'text-[#9CA3AF]'
+              mobileView === 'trainer' && activeMobileSection === 'pokedex'
+                ? 'text-[#52F1AA]'
+                : 'text-[#9CA3AF]'
             }`}
           >
             <Swords className="h-5 w-5" />
-            <span>Combate / Rutas</span>
+            <span>Pokédex</span>
           </button>
 
           <button
             type="button"
-            onClick={() => setMobileTab('box')}
+            onClick={() => jumpToMobileSection('stats')}
             className={`flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold transition ${
-              mobileTab === 'box' ? 'text-[#52F1AA]' : 'text-[#9CA3AF]'
+              mobileView === 'trainer' && activeMobileSection === 'stats'
+                ? 'text-[#52F1AA]'
+                : 'text-[#9CA3AF]'
+            }`}
+          >
+            <BarChart3 className="h-5 w-5" />
+            <span>Stats</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setMobileView('box')}
+            className={`flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold transition ${
+              mobileView === 'box' ? 'text-[#52F1AA]' : 'text-[#9CA3AF]'
             }`}
           >
             <Archive className="h-5 w-5" />
